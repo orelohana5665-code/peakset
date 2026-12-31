@@ -10,6 +10,10 @@ const store = (() => {
   };
 })();
 
+// Remember a first launch before the app writes its default workout.
+const TRANSFER_PENDING = 'peakset-transfer-pending';
+if(store.getItem('peakset-workout-v1') === null && store.getItem(TRANSFER_PENDING) === null) store.setItem(TRANSFER_PENDING, '1');
+
 // Imported or synced data is untrusted: coerce every value the page puts into its markup.
 function cleanWorkout(raw){
   let input = raw;

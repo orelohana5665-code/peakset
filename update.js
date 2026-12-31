@@ -1,5 +1,5 @@
 // Raise APP_VERSION together with version.json on every release.
-const APP_VERSION = 2;
+const APP_VERSION = 3;
 let latestVersion = APP_VERSION;
 $('#appVersion').textContent = `גרסה ${APP_VERSION}`;
 function showUpdateState(){
